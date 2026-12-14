@@ -40,12 +40,27 @@ The desktop app follows an MVC layout: `controller` (JavaFX controllers), `model
 
 ## Screenshots
 
-Add images to `docs/screenshots/` and reference them here:
+### Desktop application (JavaFX)
 
-```md
-![Login](docs/screenshots/login.png)
-![Nutrition dashboard](docs/screenshots/nutrition-dashboard.png)
-```
+**Meal tracking**: meals list with calories, average ChronoScore, filters, PDF export and personalized recommendations.
+![Meals](docs/screenshots/desktop-meals.png)
+
+**Nutrition dashboard**: score evolution and daily calories, with macronutrient breakdown per day.
+![Nutrition dashboard](docs/screenshots/desktop-nutrition-dashboard-macros.png)
+
+**ChronoScore details**: each meal is scored out of 14 on timing, nutrition, balance, interaction and risk.
+![ChronoScore details](docs/screenshots/desktop-chronoscore-details.png)
+
+**Food management with an AI assistant**: CRUD on foods, and an assistant that fills the form automatically from a food name.
+![Foods and AI assistant](docs/screenshots/desktop-foods-ai-assistant.png)
+
+**Coach view**: follow-up of the users supervised by a coach.
+![Coach view](docs/screenshots/desktop-coach-view.png)
+
+### Web platform (Symfony)
+
+**Admin space**: user supervision with access to each user's meals and nutrition dashboard.
+![Web admin](docs/screenshots/web-admin-users.png)
 
 ## Team
 
